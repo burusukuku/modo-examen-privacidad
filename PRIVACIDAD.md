@@ -1,6 +1,6 @@
 # Política de privacidad de Modo Examen
 
-**Última actualización:** 11 de diciembre de 2026 · **Versión:** 0.1.0
+**Última actualización:** 14 de diciembre de 2026 · **Versión:** 0.1.1
 
 Modo Examen es una extensión de Chrome y una aplicación de escritorio para que el profesorado supervise, dentro de su propia aula, pruebas de Blackboard que ha preparado en «modo examen». Esta política explica qué datos trata, para qué y dónde van. **El desarrollador no recibe ningún dato de la extensión del alumnado.**
 
@@ -15,7 +15,7 @@ La extensión del alumno y la aplicación del profesor hablan **solo por la red 
 
 ## 3. Qué datos trata la extensión del alumnado
 
-Solo se activa en una pestaña del campus (`campus.ilerna.com`) y solo durante una prueba que el profesor ha marcado como «modo examen». Fuera de ahí no hace nada.
+Solo se activa en una pestaña del campus (`campus.ilerna.com` o `campus.ilerna.es`) y solo durante una prueba que el profesor ha marcado como «modo examen». Fuera de ahí no hace nada.
 
 | Dato | Para qué |
 |---|---|
@@ -43,7 +43,7 @@ Además, la extensión del profesor lee de Blackboard, con la sesión del propio
 
 ## 6. Permisos de la extensión y para qué se usan
 
-- **Acceso a `campus.ilerna.com`:** identificar al usuario, leer la descripción y el título de la prueba y detectar cuándo se envía.
+- **Acceso a `campus.ilerna.com` o `campus.ilerna.es`:** identificar al usuario, leer la descripción y el título de la prueba y detectar cuándo se envía.
 - **tabs, webNavigation:** detectar pestañas y ventanas nuevas o navegación a webs no permitidas.
 - **declarativeNetRequest:** bloquear las webs no permitidas durante el examen.
 - **management:** desactivar otras extensiones al empezar y detectar si se instalan o reactivan.
@@ -71,4 +71,4 @@ José Manuel Ruiz González · **josema.rulez@gmail.com**
 
 ## Summary in English
 
-Modo Examen lets a teacher supervise Blackboard exams in the classroom. The student extension runs only on `campus.ilerna.com`, only during a teacher-enabled exam, and sends data **only to the teacher's computer over the local network** (private IP addresses). It records exam incidents (fullscreen exits, window/tab switches, length of pasted text, new tabs, blocked websites, extensions), optional screenshots of the exam tab only, and readiness checks. It does **not** log keystrokes, does not use the camera or microphone, does not record the desktop, and has no analytics or ads. Data is never sold or shared with third parties and the developer receives none of it. The teacher's desktop app contacts `api.alborcroft.es` only to check a license (name, email, school, random installation ID, version); no exam or student data is sent.
+Modo Examen lets a teacher supervise Blackboard exams in the classroom. The student extension runs only on `campus.ilerna.com` or `campus.ilerna.es`, only during a teacher-enabled exam, and sends data **only to the teacher's computer over the local network** (private IP addresses). It records exam incidents (fullscreen exits, window/tab switches, length of pasted text, new tabs, blocked websites, extensions), optional screenshots of the exam tab only, and readiness checks. It does **not** log keystrokes, does not use the camera or microphone, does not record the desktop, and has no analytics or ads. Data is never sold or shared with third parties and the developer receives none of it. The teacher's desktop app contacts `api.alborcroft.es` only to check a license (name, email, school, random installation ID, version); no exam or student data is sent.

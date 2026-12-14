@@ -12,7 +12,7 @@ th,td{border:1px solid var(--bd);padding:8px 10px;text-align:left;vertical-align
 code{background:var(--sf);padding:1px 5px;border-radius:4px}hr{border:0;border-top:1px solid var(--bd);margin:32px 0}
 </style></head><body><main>
 <h1>Política de privacidad de Modo Examen</h1>
-<p><strong>Última actualización:</strong> 11 de diciembre de 2026 · <strong>Versión:</strong> 0.1.0</p>
+<p><strong>Última actualización:</strong> 14 de diciembre de 2026 · <strong>Versión:</strong> 0.1.1</p>
 <p>Modo Examen es una extensión de Chrome y una aplicación de escritorio para que el profesorado supervise, dentro de su propia aula, pruebas de Blackboard que ha preparado en «modo examen». Esta política explica qué datos trata, para qué y dónde van. <strong>El desarrollador no recibe ningún dato de la extensión del alumnado.</strong></p>
 <h2>1. Quién es quién</h2>
 <ul>
@@ -22,7 +22,7 @@ code{background:var(--sf);padding:1px 5px;border-radius:4px}hr{border:0;border-t
 <h2>2. Cómo funciona, en una frase</h2>
 <p>La extensión del alumno y la aplicación del profesor hablan <strong>solo por la red local del aula</strong> (direcciones privadas, p. ej. 10.x.x.x o 192.168.x.x). No hay ningún servidor intermedio, ni del desarrollador ni de terceros, y la extensión no incluye analítica, publicidad ni rastreadores.</p>
 <h2>3. Qué datos trata la extensión del alumnado</h2>
-<p>Solo se activa en una pestaña del campus (<code>campus.ilerna.com</code>) y solo durante una prueba que el profesor ha marcado como «modo examen». Fuera de ahí no hace nada.</p>
+<p>Solo se activa en una pestaña del campus (<code>campus.ilerna.com</code> o <code>campus.ilerna.es</code>) y solo durante una prueba que el profesor ha marcado como «modo examen». Fuera de ahí no hace nada.</p>
 <table>
 <thead>
 <tr>
@@ -66,7 +66,7 @@ code{background:var(--sf);padding:1px 5px;border-radius:4px}hr{border:0;border-t
 <p>Además, la extensión del profesor lee de Blackboard, con la sesión del propio profesor y en su navegador, la nota de la prueba para mostrarla en su aplicación local. No se envía a ningún otro sitio.</p>
 <h2>6. Permisos de la extensión y para qué se usan</h2>
 <ul>
-<li><strong>Acceso a <code>campus.ilerna.com</code>:</strong> identificar al usuario, leer la descripción y el título de la prueba y detectar cuándo se envía.</li>
+<li><strong>Acceso a <code>campus.ilerna.com</code> o <code>campus.ilerna.es</code>:</strong> identificar al usuario, leer la descripción y el título de la prueba y detectar cuándo se envía.</li>
 <li><strong>tabs, webNavigation:</strong> detectar pestañas y ventanas nuevas o navegación a webs no permitidas.</li>
 <li><strong>declarativeNetRequest:</strong> bloquear las webs no permitidas durante el examen.</li>
 <li><strong>management:</strong> desactivar otras extensiones al empezar y detectar si se instalan o reactivan.</li>
@@ -84,5 +84,5 @@ code{background:var(--sf);padding:1px 5px;border-radius:4px}hr{border:0;border-t
 <p>José Manuel Ruiz González · <strong>josema.rulez@gmail.com</strong></p>
 <hr />
 <h2>Summary in English</h2>
-<p>Modo Examen lets a teacher supervise Blackboard exams in the classroom. The student extension runs only on <code>campus.ilerna.com</code>, only during a teacher-enabled exam, and sends data <strong>only to the teacher's computer over the local network</strong> (private IP addresses). It records exam incidents (fullscreen exits, window/tab switches, length of pasted text, new tabs, blocked websites, extensions), optional screenshots of the exam tab only, and readiness checks. It does <strong>not</strong> log keystrokes, does not use the camera or microphone, does not record the desktop, and has no analytics or ads. Data is never sold or shared with third parties and the developer receives none of it. The teacher's desktop app contacts <code>api.alborcroft.es</code> only to check a license (name, email, school, random installation ID, version); no exam or student data is sent.</p>
+<p>Modo Examen lets a teacher supervise Blackboard exams in the classroom. The student extension runs only on <code>campus.ilerna.com</code> or <code>campus.ilerna.es</code>, only during a teacher-enabled exam, and sends data <strong>only to the teacher's computer over the local network</strong> (private IP addresses). It records exam incidents (fullscreen exits, window/tab switches, length of pasted text, new tabs, blocked websites, extensions), optional screenshots of the exam tab only, and readiness checks. It does <strong>not</strong> log keystrokes, does not use the camera or microphone, does not record the desktop, and has no analytics or ads. Data is never sold or shared with third parties and the developer receives none of it. The teacher's desktop app contacts <code>api.alborcroft.es</code> only to check a license (name, email, school, random installation ID, version); no exam or student data is sent.</p>
 </main></body></html>
